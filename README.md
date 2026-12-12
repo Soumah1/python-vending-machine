@@ -1,5 +1,7 @@
 # Distributeur de boissons en Python
 
+[English](#english) · [GitHub](https://github.com/Soumah1)
+
 Une simulation interactive pour travailler la validation des entrées, le paiement et le calcul de la monnaie.
 
 ## Essayer la version console
@@ -29,3 +31,9 @@ python -m unittest -v
 
 - [main.py](main.py) sépare l’affichage du menu, la sélection et le traitement du paiement. Tester aussi un choix inconnu et un montant non numérique.
 - [distributeur2.py](distributeur2.py) explore une interface graphique avec un solde et un rendu de monnaie. Cette variante importe le module `boisson`. La commande ci-dessus utilise la version console indépendante.
+
+## English
+
+**Python vending machine**
+
+Run `python main.py` and select `4` for coffee. Enter `2.00` and check for `0.50` in change. Press `Q` to quit. Run `python -m unittest -v` to exercise [four console scenarios](test_distributeur.py), including invalid input and insufficient payment. The graphical variant has a separate module dependency.
